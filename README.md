@@ -96,7 +96,3 @@ Works as a **layer on top** of file-creation skills (docx, pptx, xlsx, pdf). It 
 | Code Efficiency | Snippets by default, full files only on request |
 | Ambiguity | One clarifying question instead of multiple guesses |
 | Shortest Path | Best answer first, no unsolicited alternatives |
-
-## License
-
-MIT
